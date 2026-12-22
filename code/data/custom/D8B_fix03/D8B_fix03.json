@@ -1,0 +1,13 @@
+{
+  "train": "data/custom/D8B_fix03/train.jsonl",
+  "epochs": 3,
+  "sha256": "3cfdeff4dc48b0dedb69417a9d707ad89008bf43c7c812bf29f6979fc635f8a7",
+  "validation": {
+    "path": "data/custom/D8B_fix03/validation.jsonl",
+    "sha256": "946acae584b9c6c0d46793628e17d70beeec69589bc6a5ebab2e6b3aed93d4c7"
+  },
+  "holdout": {
+    "path": "data/custom/D8B_fix03/holdout.jsonl",
+    "sha256": "5c8b3d67719c7a04c6fd9c0bfcd33a419665017737e873aaddd83edcf1c1bebf"
+  }
+}

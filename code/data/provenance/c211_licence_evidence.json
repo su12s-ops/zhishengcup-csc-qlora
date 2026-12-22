@@ -1,0 +1,92 @@
+{
+  "wikinews": {
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence_url": "https://zh.wikinews.org/w/api.php?action=query&meta=siteinfo&siprop=general|rightsinfo",
+    "quote": "'url': 'https://creativecommons.org/licenses/by/4.0/', 'text': 'Creative Commons Attribution 4.0'",
+    "attribution": "中文维基新闻贡献者 + 来源 URL + 许可链接",
+    "share_alike": false,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "wikipedia": {
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+    "evidence_url": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=general|rightsinfo",
+    "quote": "'url': 'https://creativecommons.org/licenses/by-sa/4.0/deed.zh', 'text': 'Creative Commons Attribution-Share Alike 4.0'",
+    "attribution": "中文维基百科贡献者 + 页面 oldid 永久链接 + 许可链接",
+    "share_alike": true,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "wikibooks": {
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+    "evidence_url": "https://zh.wikibooks.org/w/api.php?action=query&meta=siteinfo&siprop=general|rightsinfo",
+    "quote": "Creative Commons Attribution-Share Alike 4.0",
+    "attribution": "中文维基教科书贡献者",
+    "share_alike": true,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "wikivoyage": {
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+    "evidence_url": "https://zh.wikivoyage.org/w/api.php?action=query&meta=siteinfo&siprop=general|rightsinfo",
+    "quote": "Creative Commons Attribution-Share Alike 4.0",
+    "attribution": "中文维基导游贡献者",
+    "share_alike": true,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "wikiversity": {
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.zh",
+    "evidence_url": "https://zh.wikiversity.org/w/api.php?action=query&meta=siteinfo&siprop=general|rightsinfo",
+    "quote": "Creative Commons Attribution-Share Alike 4.0",
+    "attribution": "中文维基学院贡献者",
+    "share_alike": true,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "python_docs": {
+    "license": "Python Software Foundation License Version 2",
+    "url": "https://docs.python.org/zh-cn/3/license.html",
+    "evidence_url": "https://docs.python.org/zh-cn/3/about.html",
+    "quote": "本页面采用 Python 软件基金会许可证第 2 版授权。",
+    "attribution": "Python 文档贡献者（docs.python.org/zh-cn）",
+    "share_alike": false,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "mdn": {
+    "license": "CC BY-SA 2.5+",
+    "url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "evidence_url": "https://developer.mozilla.org/zh-CN/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+    "quote": "知识共享 署名—相同方式共享（CC-BY-SA）V2.5 及以上版本发布",
+    "attribution": "Mozilla 贡献者 + MDN URL",
+    "share_alike": true,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  },
+  "who": {
+    "license": "CC BY-NC-SA 3.0 IGO",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/igo/deed.zh",
+    "evidence_url": "https://www.who.int/zh/about/policies/publishing/copyright",
+    "quote": "根据知识共享署名——非商业性使用——相同方式共享3.0政府间组织（CC BY-NC-SA 3.0 IGO）许可协议发布的世卫组织材料",
+    "attribution": "世界卫生组织（WHO）",
+    "share_alike": true,
+    "commercial_allowed": false,
+    "modification_allowed": true
+  },
+  "gongbao": {
+    "license": "中华人民共和国著作权法第五条第一项",
+    "url": "https://www.gov.cn/zhengce/2020-11/11/content_5561681.htm",
+    "evidence_url": "https://www.gov.cn/gongbao/",
+    "quote": "本法不适用于：（一）法律、法规，国家机关的决议、决定、命令和其他具有立法、行政、司法性质的文件，及其官方正式译文",
+    "attribution": "国务院公报（www.gov.cn/gongbao）原文 URL",
+    "share_alike": false,
+    "commercial_allowed": true,
+    "modification_allowed": true
+  }
+}

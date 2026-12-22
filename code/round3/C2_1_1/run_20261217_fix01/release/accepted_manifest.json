@@ -1,0 +1,22 @@
+{
+  "version": "C2.1.1",
+  "run_id": "final_acceptance_02",
+  "partial": true,
+  "n": 590,
+  "input_n": 1000,
+  "gap_to_1000": 410,
+  "by_split": {
+    "train": 467,
+    "validation": 61,
+    "holdout": 62
+  },
+  "files": {
+    "train.jsonl": "75de9ad5d106f64d66185dc6e2e446dba75933f64574c697783cf6a5eade2473",
+    "validation.jsonl": "946acae584b9c6c0d46793628e17d70beeec69589bc6a5ebab2e6b3aed93d4c7",
+    "holdout.jsonl": "5c8b3d67719c7a04c6fd9c0bfcd33a419665017737e873aaddd83edcf1c1bebf",
+    "metadata.jsonl": "974a41500eb3338956045425a1dc529605c777c5468e62fec18ddb643c3d5f30"
+  },
+  "original_ledger_sha256": "71af5aeea4bb4f9a57cf52e7415ec049dfe32e51d908567c3b41bc3073fbffc6",
+  "audit_ledger_sha256": "d44dfda8247ed624eb79c08cff68f5d5fbe1cb772b639650a15edab1eca0b5e2",
+  "decisions_sha256": "1bd0881ab5f5e002eb0241edc41f9122b60c7de80d49a4687230cf13e378caf6"
+}

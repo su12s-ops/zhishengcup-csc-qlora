@@ -1,0 +1,174 @@
+{"correct": "规", "wrong": "现", "note": "C1 已审词例 规定→现定", "source": "c1_shape_rule", "word_example": "规定→现定"}
+{"correct": "供", "wrong": "拱", "note": "C1 已审词例 提供→提拱", "source": "c1_shape_rule", "word_example": "提供→提拱"}
+{"correct": "责", "wrong": "贵", "note": "C1 已审词例 负责→负贵", "source": "c1_shape_rule", "word_example": "负责→负贵"}
+{"correct": "术", "wrong": "木", "note": "C1 已审词例 技术→技木", "source": "c1_shape_rule", "word_example": "技术→技木"}
+{"correct": "司", "wrong": "可", "note": "C1 已审词例 公司→公可", "source": "c1_shape_rule", "word_example": "公司→公可"}
+{"correct": "程", "wrong": "呈", "note": "C1 已审词例 工程→工呈", "source": "c1_shape_rule", "word_example": "工程→工呈"}
+{"correct": "建", "wrong": "健", "note": "C1 已审词例 建设→健设", "source": "c1_shape_rule", "word_example": "建设→健设"}
+{"correct": "备", "wrong": "各", "note": "C1 已审词例 设备→设各", "source": "c1_shape_rule", "word_example": "设备→设各"}
+{"correct": "量", "wrong": "里", "note": "C1 已审词例 质量→质里", "source": "c1_shape_rule", "word_example": "质量→质里"}
+{"correct": "府", "wrong": "俯", "note": "C1 已审词例 政府→政俯", "source": "c1_shape_rule", "word_example": "政府→政俯"}
+{"correct": "准", "wrong": "淮", "note": "C1 已审词例 批准→批淮", "source": "c1_shape_rule", "word_example": "批准→批淮"}
+{"correct": "估", "wrong": "沽", "note": "C1 已审词例 评估→评沽", "source": "c1_shape_rule", "word_example": "评估→评沽"}
+{"correct": "施", "wrong": "拖", "note": "C1 已审词例 实施→实拖", "source": "c1_shape_rule", "word_example": "实施→实拖"}
+{"correct": "构", "wrong": "沟", "note": "C1 已审词例 机构→机沟", "source": "c1_shape_rule", "word_example": "机构→机沟"}
+{"correct": "场", "wrong": "扬", "note": "C1 已审词例 机场→机扬", "source": "c1_shape_rule", "word_example": "机场→机扬"}
+{"correct": "理", "wrong": "埋", "note": "C1 已审词例 处理→处埋", "source": "c1_shape_rule", "word_example": "处理→处埋"}
+{"correct": "检", "wrong": "捡", "note": "C1 已审词例 检查→捡查", "source": "c1_shape_rule", "word_example": "检查→捡查"}
+{"correct": "调", "wrong": "凋", "note": "C1 已审词例 协调→协凋", "source": "c1_shape_rule", "word_example": "协调→协凋"}
+{"correct": "围", "wrong": "国", "note": "C1 已审词例 范围→范国", "source": "c1_shape_rule", "word_example": "范围→范国"}
+{"correct": "任", "wrong": "住", "note": "C1 已审词例 责任→责住", "source": "c1_shape_rule", "word_example": "责任→责住"}
+{"correct": "料", "wrong": "科", "note": "C1 已审词例 资料→资科", "source": "c1_shape_rule", "word_example": "资料→资科"}
+{"correct": "目", "wrong": "日", "note": "C1 已审词例 项目→项日", "source": "c1_shape_rule", "word_example": "项目→项日"}
+{"correct": "序", "wrong": "予", "note": "C1 已审词例 程序→程予", "source": "c1_shape_rule", "word_example": "程序→程予"}
+{"correct": "险", "wrong": "检", "note": "C1 已审词例 风险→风检", "source": "c1_shape_rule", "word_example": "风险→风检"}
+{"correct": "录", "wrong": "绿", "note": "C1 已审词例 记录→记绿", "source": "c1_shape_rule", "word_example": "记录→记绿"}
+{"correct": "位", "wrong": "住", "note": "C1 已审词例 单位→单住", "source": "c1_shape_rule", "word_example": "单位→单住"}
+{"correct": "间", "wrong": "问", "note": "C1 已审词例 时间→时问", "source": "c1_shape_rule", "word_example": "时间→时问"}
+{"correct": "容", "wrong": "客", "note": "C1 已审词例 内容→内客", "source": "c1_shape_rule", "word_example": "内容→内客"}
+{"correct": "发", "wrong": "友", "note": "C1 已审词例 发布→友布", "source": "c1_shape_rule", "word_example": "发布→友布"}
+{"correct": "计", "wrong": "汁", "note": "C1 已审词例 设计→设汁", "source": "c1_shape_rule", "word_example": "设计→设汁"}
+{"correct": "村", "wrong": "材", "note": "C1 已审词例 农村→农材", "source": "c1_shape_rule", "word_example": "农村→农材"}
+{"correct": "验", "wrong": "脸", "note": "C1 已审词例 检验→检脸", "source": "c1_shape_rule", "word_example": "检验→检脸"}
+{"correct": "查", "wrong": "杳", "note": "C1 已审词例 调查→调杳", "source": "c1_shape_rule", "word_example": "调查→调杳"}
+{"correct": "全", "wrong": "金", "note": "C1 已审词例 安全→安金", "source": "c1_shape_rule", "word_example": "安全→安金"}
+{"correct": "限", "wrong": "眼", "note": "C1 已审词例 期限→期眼", "source": "c1_shape_rule", "word_example": "期限→期眼"}
+{"correct": "已", "wrong": "己", "note": "C1 已审词例 已经→己经", "source": "c1_shape_rule", "word_example": "已经→己经"}
+{"correct": "项", "wrong": "顶", "note": "C1 已审词例 项目→顶目", "source": "c1_shape_rule", "word_example": "项目→顶目"}
+{"correct": "择", "wrong": "译", "note": "C1 已审词例 选择→选译", "source": "c1_shape_rule", "word_example": "选择→选译"}
+{"correct": "资", "wrong": "姿", "note": "C1 已审词例 资料→姿料", "source": "c1_shape_rule", "word_example": "资料→姿料"}
+{"correct": "己", "wrong": "已", "note": "C1 已审词例 自己→自已", "source": "c1_shape_rule", "word_example": "自己→自已"}
+{"correct": "未", "wrong": "末", "note": "C1 已审词例 未来→末来", "source": "c1_shape_rule", "word_example": "未来→末来"}
+{"correct": "织", "wrong": "识", "note": "C1 已审词例 组织→组识", "source": "c1_shape_rule", "word_example": "组织→组识"}
+{"correct": "照", "wrong": "昭", "note": "C1 已审词例 按照→按昭", "source": "c1_shape_rule", "word_example": "按照→按昭"}
+{"correct": "员", "wrong": "贝", "note": "C1 已审词例 人员→人贝", "source": "c1_shape_rule", "word_example": "人员→人贝"}
+{"correct": "请", "wrong": "清", "note": "C1 已审词例 申请→申清", "source": "c1_shape_rule", "word_example": "申请→申清"}
+{"correct": "申", "wrong": "甲", "note": "C1 已审词例 申请→甲请", "source": "c1_shape_rule", "word_example": "申请→甲请"}
+{"correct": "据", "wrong": "居", "note": "C1 已审词例 根据→根居", "source": "c1_shape_rule", "word_example": "根据→根居"}
+{"correct": "告", "wrong": "吉", "note": "C1 已审词例 报告→报吉", "source": "c1_shape_rule", "word_example": "报告→报吉"}
+{"correct": "决", "wrong": "诀", "note": "C1 已审词例 决定→诀定", "source": "c1_shape_rule", "word_example": "决定→诀定"}
+{"correct": "护", "wrong": "扩", "note": "C1 已审词例 保护→保扩", "source": "c1_shape_rule", "word_example": "保护→保扩"}
+{"correct": "记", "wrong": "纪", "note": "C1 已审词例 登记→登纪", "source": "c1_shape_rule", "word_example": "登记→登纪"}
+{"correct": "品", "wrong": "吕", "note": "C1 已审词例 产品→产吕", "source": "c1_shape_rule", "word_example": "产品→产吕"}
+{"correct": "金", "wrong": "全", "note": "C1 已审词例 金融→全融", "source": "c1_shape_rule", "word_example": "金融→全融"}
+{"correct": "人", "wrong": "入", "note": "C1 已审词例 个人→个入", "source": "c1_shape_rule", "word_example": "个人→个入"}
+{"correct": "材", "wrong": "村", "note": "C1 已审词例 材料→村料", "source": "c1_shape_rule", "word_example": "材料→村料"}
+{"correct": "大", "wrong": "犬", "note": "C1 已审词例 重大→重犬", "source": "c1_shape_rule", "word_example": "重大→重犬"}
+{"correct": "响", "wrong": "晌", "note": "C1 已审词例 影响→影晌", "source": "c1_shape_rule", "word_example": "影响→影晌"}
+{"correct": "运", "wrong": "远", "note": "C1 已审词例 运行→远行", "source": "c1_shape_rule", "word_example": "运行→远行"}
+{"correct": "力", "wrong": "刀", "note": "C1 已审词例 能力→能刀", "source": "c1_shape_rule", "word_example": "能力→能刀"}
+{"correct": "制", "wrong": "刮", "note": "C1 已审词例 控制→控刮", "source": "c1_shape_rule", "word_example": "控制→控刮"}
+{"correct": "具", "wrong": "其", "note": "C1 已审词例 具有→其有", "source": "c1_shape_rule", "word_example": "具有→其有"}
+{"correct": "训", "wrong": "川", "note": "C1 已审词例 培训→培川", "source": "c1_shape_rule", "word_example": "培训→培川"}
+{"correct": "担", "wrong": "但", "note": "C1 已审词例 承担→承但", "source": "c1_shape_rule", "word_example": "承担→承但"}
+{"correct": "主", "wrong": "王", "note": "C1 已审词例 主要→王要", "source": "c1_shape_rule", "word_example": "主要→王要"}
+{"correct": "络", "wrong": "洛", "note": "C1 已审词例 网络→网洛", "source": "c1_shape_rule", "word_example": "网络→网洛"}
+{"correct": "生", "wrong": "牛", "note": "C1 已审词例 发生→发牛", "source": "c1_shape_rule", "word_example": "发生→发牛"}
+{"correct": "果", "wrong": "里", "note": "C1 已审词例 结果→结里", "source": "c1_shape_rule", "word_example": "结果→结里"}
+{"correct": "问", "wrong": "间", "note": "C1 已审词例 问题→间题", "source": "c1_shape_rule", "word_example": "问题→间题"}
+{"correct": "议", "wrong": "仪", "note": "C1 已审词例 协议→协仪", "source": "c1_shape_rule", "word_example": "协议→协仪"}
+{"correct": "升", "wrong": "开", "note": "C1 已审词例 提升→提开", "source": "c1_shape_rule", "word_example": "提升→提开"}
+{"correct": "面", "wrong": "而", "note": "C1 已审词例 书面→书而", "source": "c1_shape_rule", "word_example": "书面→书而"}
+{"correct": "知", "wrong": "和", "note": "C1 已审词例 告知→告和", "source": "c1_shape_rule", "word_example": "告知→告和"}
+{"correct": "册", "wrong": "删", "note": "C1 已审词例 注册→注删", "source": "c1_shape_rule", "word_example": "注册→注删"}
+{"correct": "育", "wrong": "肓", "note": "C1 已审词例 教育→教肓", "source": "c1_shape_rule", "word_example": "教育→教肓"}
+{"correct": "成", "wrong": "咸", "note": "C1 已审词例 形成→形咸", "source": "c1_shape_rule", "word_example": "形成→形咸"}
+{"correct": "存", "wrong": "仔", "note": "C1 已审词例 保存→保仔", "source": "c1_shape_rule", "word_example": "保存→保仔"}
+{"correct": "析", "wrong": "折", "note": "C1 已审词例 分析→分折", "source": "c1_shape_rule", "word_example": "分析→分折"}
+{"correct": "权", "wrong": "杈", "note": "C1 已审词例 授权→授杈", "source": "c1_shape_rule", "word_example": "授权→授杈"}
+{"correct": "康", "wrong": "廉", "note": "C1 已审词例 健康→健廉", "source": "c1_shape_rule", "word_example": "健康→健廉"}
+{"correct": "守", "wrong": "宇", "note": "C1 已审词例 遵守→遵宇", "source": "c1_shape_rule", "word_example": "遵守→遵宇"}
+{"correct": "法", "wrong": "去", "note": "C1 已审词例 方法→方去", "source": "c1_shape_rule", "word_example": "方法→方去"}
+{"correct": "格", "wrong": "恪", "note": "C1 已审词例 价格→价恪", "source": "c1_shape_rule", "word_example": "价格→价恪"}
+{"correct": "真", "wrong": "直", "note": "C1 已审词例 真实→直实", "source": "c1_shape_rule", "word_example": "真实→直实"}
+{"correct": "集", "wrong": "焦", "note": "C1 已审词例 收集→收焦", "source": "c1_shape_rule", "word_example": "收集→收焦"}
+{"correct": "复", "wrong": "夏", "note": "C1 已审词例 恢复→恢夏", "source": "c1_shape_rule", "word_example": "恢复→恢夏"}
+{"correct": "中", "wrong": "申", "note": "C1 已审词例 中心→申心", "source": "c1_shape_rule", "word_example": "中心→申心"}
+{"correct": "史", "wrong": "吏", "note": "C1 已审词例 历史→历吏", "source": "c1_shape_rule", "word_example": "历史→历吏"}
+{"correct": "活", "wrong": "话", "note": "C1 已审词例 生活→生话", "source": "c1_shape_rule", "word_example": "生活→生话"}
+{"correct": "友", "wrong": "有", "note": "C1 已审词例 朋友→朋有", "source": "c1_shape_rule", "word_example": "朋友→朋有"}
+{"correct": "道", "wrong": "首", "note": "C1 已审词例 知道→知首", "source": "c1_shape_rule", "word_example": "知道→知首"}
+{"correct": "得", "wrong": "待", "note": "C1 已审词例 记得→记待", "source": "c1_shape_rule", "word_example": "记得→记待"}
+{"correct": "睛", "wrong": "晴", "note": "C1 已审词例 眼睛→眼晴", "source": "c1_shape_rule", "word_example": "眼睛→眼晴"}
+{"correct": "续", "wrong": "读", "note": "C1 已审词例 继续→继读", "source": "c1_shape_rule", "word_example": "继续→继读"}
+{"correct": "化", "wrong": "比", "note": "C1 已审词例 变化→变比", "source": "c1_shape_rule", "word_example": "变化→变比"}
+{"correct": "拔", "wrong": "拨", "note": "扌旁；右边 犮/发 部件不同，笔画不同", "source": "manual_verified", "word_example": ""}
+{"correct": "拨", "wrong": "拔", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "末", "wrong": "未", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "士", "wrong": "土", "note": "上横长下横短 = 士；下横长 = 土", "source": "manual_verified", "word_example": ""}
+{"correct": "土", "wrong": "士", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "天", "wrong": "夭", "note": "首笔撇 vs 横：天（横）夭（撇）", "source": "manual_verified", "word_example": ""}
+{"correct": "千", "wrong": "干", "note": "首笔撇 vs 横", "source": "manual_verified", "word_example": ""}
+{"correct": "午", "wrong": "牛", "note": "竖是否出头", "source": "manual_verified", "word_example": ""}
+{"correct": "刀", "wrong": "力", "note": "撇是否穿出横折钩", "source": "manual_verified", "word_example": ""}
+{"correct": "厂", "wrong": "广", "note": "广上有点", "source": "manual_verified", "word_example": ""}
+{"correct": "儿", "wrong": "几", "note": "竖弯钩/横折弯钩", "source": "manual_verified", "word_example": ""}
+{"correct": "乌", "wrong": "鸟", "note": "鸟字多一点（眼睛）", "source": "manual_verified", "word_example": ""}
+{"correct": "勺", "wrong": "匀", "note": "内部一点 vs 两点", "source": "manual_verified", "word_example": ""}
+{"correct": "免", "wrong": "兔", "note": "兔有一点", "source": "manual_verified", "word_example": ""}
+{"correct": "折", "wrong": "拆", "note": "拆右多一点", "source": "manual_verified", "word_example": ""}
+{"correct": "拆", "wrong": "折", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "贷", "wrong": "货", "note": "代 vs 化 部件", "source": "manual_verified", "word_example": ""}
+{"correct": "货", "wrong": "贷", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "蓝", "wrong": "篮", "note": "草字头 vs 竹字头", "source": "manual_verified", "word_example": ""}
+{"correct": "篮", "wrong": "蓝", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "密", "wrong": "蜜", "note": "山底 vs 虫底", "source": "manual_verified", "word_example": ""}
+{"correct": "蜜", "wrong": "密", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "副", "wrong": "幅", "note": "刂旁 vs 巾旁", "source": "manual_verified", "word_example": ""}
+{"correct": "幅", "wrong": "副", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "侯", "wrong": "候", "note": "候多一竖", "source": "manual_verified", "word_example": ""}
+{"correct": "候", "wrong": "侯", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "象", "wrong": "像", "note": "象无亻；像有亻", "source": "manual_verified", "word_example": ""}
+{"correct": "像", "wrong": "象", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "燥", "wrong": "躁", "note": "火旁 vs 足旁", "source": "manual_verified", "word_example": ""}
+{"correct": "躁", "wrong": "燥", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "辩", "wrong": "辨", "note": "讠旁 vs 刂形中间", "source": "manual_verified", "word_example": ""}
+{"correct": "辨", "wrong": "辩", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "峰", "wrong": "锋", "note": "山旁 vs 钅旁", "source": "manual_verified", "word_example": ""}
+{"correct": "锋", "wrong": "峰", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "竟", "wrong": "竞", "note": "竟有里中曰；竞为立+兄", "source": "manual_verified", "word_example": ""}
+{"correct": "竞", "wrong": "竟", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "栽", "wrong": "裁", "note": "木底 vs 衣底", "source": "manual_verified", "word_example": ""}
+{"correct": "裁", "wrong": "栽", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "崇", "wrong": "祟", "note": "崇山字头；祟出字头", "source": "manual_verified", "word_example": ""}
+{"correct": "帐", "wrong": "账", "note": "巾旁 vs 贝旁", "source": "manual_verified", "word_example": ""}
+{"correct": "符", "wrong": "付", "note": "符有竹头", "source": "manual_verified", "word_example": ""}
+{"correct": "园", "wrong": "圆", "note": "园囗元 vs 圆囗员", "source": "manual_verified", "word_example": ""}
+{"correct": "圆", "wrong": "园", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "带", "wrong": "戴", "note": "戴有戈/異部件", "source": "manual_verified", "word_example": ""}
+{"correct": "座", "wrong": "坐", "note": "座有广字头", "source": "manual_verified", "word_example": ""}
+{"correct": "坐", "wrong": "座", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "度", "wrong": "渡", "note": "渡有三点水", "source": "manual_verified", "word_example": ""}
+{"correct": "渡", "wrong": "度", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "健", "wrong": "建", "note": "健有亻", "source": "manual_verified", "word_example": ""}
+{"correct": "捡", "wrong": "检", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "清", "wrong": "请", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "持", "wrong": "特", "note": "扌旁 vs 牛旁", "source": "manual_verified", "word_example": ""}
+{"correct": "待", "wrong": "侍", "note": "彳旁 vs 亻旁", "source": "manual_verified", "word_example": ""}
+{"correct": "侍", "wrong": "待", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "遵", "wrong": "尊", "note": "遵有辶", "source": "manual_verified", "word_example": ""}
+{"correct": "尊", "wrong": "遵", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "读", "wrong": "续", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "籍", "wrong": "藉", "note": "竹头 vs 草头", "source": "manual_verified", "word_example": ""}
+{"correct": "藉", "wrong": "籍", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "蓬", "wrong": "篷", "note": "草头 vs 竹头", "source": "manual_verified", "word_example": ""}
+{"correct": "篷", "wrong": "蓬", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "振", "wrong": "震", "note": "扌旁 vs 雨头", "source": "manual_verified", "word_example": ""}
+{"correct": "震", "wrong": "振", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "即", "wrong": "既", "note": "既/即 右部结构不同", "source": "manual_verified", "word_example": ""}
+{"correct": "既", "wrong": "即", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "纪", "wrong": "记", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "治", "wrong": "冶", "note": "氵旁 vs 冫旁", "source": "manual_verified", "word_example": ""}
+{"correct": "冶", "wrong": "治", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "淮", "wrong": "准", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "钉", "wrong": "订", "note": "钅旁 vs 讠旁", "source": "manual_verified", "word_example": ""}
+{"correct": "订", "wrong": "钉", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "练", "wrong": "炼", "note": "纟旁 vs 火旁", "source": "manual_verified", "word_example": ""}
+{"correct": "炼", "wrong": "练", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "历", "wrong": "厉", "note": "历为厂+力；厉为厂+万", "source": "manual_verified", "word_example": ""}
+{"correct": "厉", "wrong": "历", "note": "同上（反向）", "source": "manual_verified", "word_example": ""}
+{"correct": "苹", "wrong": "萍", "note": "草头 vs 三点水+平", "source": "manual_verified", "word_example": ""}
+{"correct": "冒", "wrong": "昌", "note": "冒上日下目；昌上日下日", "source": "manual_verified", "word_example": ""}
+{"correct": "刺", "wrong": "剌", "note": "刺束旁 vs 剌束的竖不同", "source": "manual_verified", "word_example": ""}
+{"correct": "冠", "wrong": "寇", "note": "冠冖寸；寇宀+元+攴", "source": "manual_verified", "word_example": ""}
+{"correct": "洒", "wrong": "酒", "note": "洒氵+西；酒氵+酉", "source": "manual_verified", "word_example": ""}

@@ -1,0 +1,36 @@
+{
+  "base": "Qwen3-1.7B-Base",
+  "quantization": "nf4",
+  "double_quant": true,
+  "bnb_compute_dtype": "float16",
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "bias": "none",
+  "trainable_params_expected": 3211264,
+  "lr": 0.0001,
+  "batch": 1,
+  "accum": 8,
+  "max_len": 256,
+  "checkpointing": true,
+  "gradient_checkpointing_reentrant": false,
+  "precision": "fp16_autocast_gradscaler_128",
+  "seed": 20261216,
+  "shuffle": "precomputed paired-index shuffle from random.Random(20261216); frozen in data.epoch_orders",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "grad_clip": 1.0,
+  "warmup_ratio": 0.05,
+  "last_group_normalization": "loss / actual_group_size"
+}

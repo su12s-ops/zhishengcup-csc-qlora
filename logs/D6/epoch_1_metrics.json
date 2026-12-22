@@ -1,0 +1,23 @@
+{
+  "epoch": 1,
+  "step": 204,
+  "unique_ids": 1630,
+  "sample_uses": 1630,
+  "ids_order_sha256": "236df3a7071d3de60b8df72e33cc3134c8598bd70f1761bfda4ec4e92177c4da",
+  "mean_loss": 0.14311558585946518,
+  "validation_nll": 0.14235452706390012,
+  "adapter": {
+    "tensors": 224,
+    "nonzero_B": 112,
+    "files": {
+      "adapter_config.json": "0422c6d09a08ac72c044bfa08f4b81c8a8369ae11afc48a2014c4282e761e403",
+      "adapter_model.safetensors": "d85029fe01656ed5f73ca1db6aae8f1ed707784193837f2dde81d862841e4f79"
+    }
+  },
+  "adapter_path": "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\experiments\\12月19日_09时28分_第11次训练\\checkpoints\\epoch_1\\adapter",
+  "changed_tensors": 224,
+  "delta_from_initial_l2": 4.605841099976441,
+  "max_abs_delta": 0.014667054638266563,
+  "seconds": 696.0826739999998,
+  "epoch_end_step": 204
+}

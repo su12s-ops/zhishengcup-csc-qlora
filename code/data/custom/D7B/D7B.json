@@ -1,0 +1,13 @@
+{
+  "train": "data/custom/D7B/train.jsonl",
+  "epochs": 3,
+  "sha256": "54da6b801b25e91399b158279cd5ba1f88bb9eda6dc93f32da08d06420aa933d",
+  "validation": {
+    "path": "data/custom/D7B/validation.jsonl",
+    "sha256": "946acae584b9c6c0d46793628e17d70beeec69589bc6a5ebab2e6b3aed93d4c7"
+  },
+  "holdout": {
+    "path": "data/custom/D7B/holdout.jsonl",
+    "sha256": "5c8b3d67719c7a04c6fd9c0bfcd33a419665017737e873aaddd83edcf1c1bebf"
+  }
+}

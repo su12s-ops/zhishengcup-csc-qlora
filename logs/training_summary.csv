@@ -1,0 +1,3 @@
+arm,archive,train_n,steps_per_epoch,total_steps,warmup,sample_uses,supervised_tokens_sum,max_input_tokens,mean_input_tokens,mean_loss,max_allocated_mib,max_reserved_mib,seconds,gpu
+D6,12月19日_09时28分_第11次训练,1630,204,612,31,4890,45761,142,82.15,0.078124,2834.19,3024.0,2126.3,NVIDIA GeForce RTX 3060 Laptop GPU / board_peak 4939 MiB / dedicated_peak 3164.89 MiB
+D10,12月22日_01时50分_第20次训练,2944,368,1104,56,8832,77139,143,78.34,0.078106,2836.9,3028.0,4012.9,NVIDIA GeForce RTX 3060 Laptop GPU / board_peak 3169 MiB / dedicated_peak 3168.89 MiB

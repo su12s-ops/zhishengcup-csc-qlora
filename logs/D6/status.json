@@ -1,0 +1,20 @@
+{
+  "status": "finished",
+  "kind": "train",
+  "board_peak": 4939,
+  "dedicated_peak": 3164.88671875,
+  "samples": 10549,
+  "pid_samples": 10535,
+  "guard_mib": 5120,
+  "launch_board_lt_mib": 1120,
+  "timezone": "Asia/Shanghai (UTC+08:00)",
+  "uuid": "GPU-905f64c6-e2fd-47f1-75d8-0de9924369f9",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "total_mib": 6144,
+  "initial_board_mib": 1118,
+  "free_mib": 4877,
+  "driver": "621.24",
+  "worker_pid": 16284,
+  "worker_returncode": 0,
+  "seconds": 2157.5727997999998
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "formal_training_summary_v1",
+  "archive_label": "12月22日_01时50分_第20次训练",
+  "sequence": 20,
+  "arm": "D10",
+  "train_n": 2944,
+  "epochs": 3,
+  "steps_per_epoch": 368,
+  "total_steps": 1104,
+  "warmup_steps": 56,
+  "sample_uses": 8832,
+  "micro_steps": 8832,
+  "dataset_tokens_sum": 230632,
+  "dataset_supervised_tokens_sum": 77139,
+  "per_epoch_tokens_exposure": 691896,
+  "per_epoch_supervised_tokens_exposure": 231417,
+  "max_input_tokens": 143,
+  "mean_input_tokens": 78.33967391304348,
+  "mean_supervised_tokens": 26.20210597826087,
+  "mean_loss": 0.078106429116026,
+  "validation_nll_step0": 0.5214818303213745,
+  "epochs_metrics": [
+    {
+      "epoch": 1,
+      "step": 368,
+      "unique_ids": 2944,
+      "sample_uses": 2944,
+      "ids_order_sha256": "d90745775dd39fa6a554b90b2fc09d227ac031fab74361212d8713af802d2bd2",
+      "mean_loss": 0.1456505328676868,
+      "validation_nll": 0.13609554760358927,
+      "adapter": {
+        "tensors": 224,
+        "nonzero_B": 112,
+        "files": {
+          "adapter_config.json": "e0b97362efb4be8f7e7ea114c1dadc33016ffaf5373fa48c8b008889e625daa2",
+          "adapter_model.safetensors": "c268995e6af66426a270c0fba59122073a630ee5742e14d10a10c4717ca2aaf1"
+        }
+      },
+      "adapter_path": "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\experiments\\12月22日_01时50分_第20次训练\\checkpoints\\epoch_1\\adapter",
+      "changed_tensors": 224,
+      "delta_from_initial_l2": 5.502095096057799,
+      "max_abs_delta": 0.018165798857808113,
+      "seconds": 1344.6558001999983,
+      "epoch_end_step": 368
+    },
+    {
+      "epoch": 2,
+      "step": 736,
+      "unique_ids": 2944,
+      "sample_uses": 2944,
+      "ids_order_sha256": "cb74b4a34e3e29be36b49db634450f9d49b03bb6e90d3bd5dd0c92c1f6391209",
+      "mean_loss": 0.05591074949218922,
+      "validation_nll": 0.13745362755715357,
+      "adapter": {
+        "tensors": 224,
+        "nonzero_B": 112,
+        "files": {
+          "adapter_config.json": "e0b97362efb4be8f7e7ea114c1dadc33016ffaf5373fa48c8b008889e625daa2",
+          "adapter_model.safetensors": "a891a6f8173ff7ab326846ed8842d60cf082a6cee313228230f2aa120422c37f"
+        }
+      },
+      "adapter_path": "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\experiments\\12月22日_01时50分_第20次训练\\checkpoints\\epoch_2\\adapter",
+      "changed_tensors": 224,
+      "delta_from_initial_l2": 6.717860705272855,
+      "max_abs_delta": 0.023907415568828583,
+      "seconds": 1333.0735797000016,
+      "epoch_end_step": 736
+    },
+    {
+      "epoch": 3,
+      "step": 1104,
+      "unique_ids": 2944,
+      "sample_uses": 2944,
+      "ids_order_sha256": "e7039a8a777c49aa67bda2ad230bff5b9c8eb81fe0332ab3e51e8bb527111475",
+      "mean_loss": 0.03275800498820192,
+      "validation_nll": 0.14773139627206666,
+      "adapter": {
+        "tensors": 224,
+        "nonzero_B": 112,
+        "files": {
+          "adapter_config.json": "e0b97362efb4be8f7e7ea114c1dadc33016ffaf5373fa48c8b008889e625daa2",
+          "adapter_model.safetensors": "8cfd0ba1d45d6f160123cb241e39339e0b104f56d2d54fddfe4ab379d827dcf6"
+        }
+      },
+      "adapter_path": "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\experiments\\12月22日_01时50分_第20次训练\\checkpoints\\epoch_3\\adapter",
+      "changed_tensors": 224,
+      "delta_from_initial_l2": 6.962284662461522,
+      "max_abs_delta": 0.025488462299108505,
+      "seconds": 1326.605204899999,
+      "epoch_end_step": 1104
+    }
+  ],
+  "initial_parameters_sha256": "acaa9e1c49b0dee59804b572e1ef5eb2cfd7b4d43430032963b22dbf384f464d",
+  "final_parameters_delta_l2": 6.962284662461522,
+  "final_changed_tensors": 224,
+  "final_adapter": {
+    "tensors": 224,
+    "nonzero_B": 112,
+    "files": {
+      "adapter_config.json": "e0b97362efb4be8f7e7ea114c1dadc33016ffaf5373fa48c8b008889e625daa2",
+      "adapter_model.safetensors": "8cfd0ba1d45d6f160123cb241e39339e0b104f56d2d54fddfe4ab379d827dcf6"
+    }
+  },
+  "final_adapter_path": "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\experiments\\12月22日_01时50分_第20次训练\\adapter",
+  "max_allocated_mib": 2836.9,
+  "max_reserved_mib": 3028.0,
+  "quantization": {
+    "load_seconds": 7.319,
+    "nf4_double_layers": 196,
+    "compute_dtype": "float16",
+    "device": "cuda:0",
+    "tokenizer_length": 151669,
+    "vocab_size": 151936,
+    "allocated_mib_after_load": 1288.46,
+    "reserved_mib_after_load": 1722.0
+  },
+  "torch": "2.6.0+cu126",
+  "transformers": "4.57.6",
+  "peft": "0.17.0",
+  "cuda_version": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "run_started_utc": "2026-12-21T17:51:10.839082+00:00",
+  "finished_utc": "2026-12-21T18:58:03.757337+00:00",
+  "finished_at_beijing": "2026-12-22T02:58:03.757337+08:00",
+  "seconds": 4012.9183574000017,
+  "micro_evidence_records": 8832,
+  "update_evidence_records": 1104,
+  "validation_nll_points": 4,
+  "zero_B_at_initial": true,
+  "skipped_updates": 0
+}

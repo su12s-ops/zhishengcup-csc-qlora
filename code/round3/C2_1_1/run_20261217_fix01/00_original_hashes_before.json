@@ -1,0 +1,36 @@
+{
+  "files": [
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/holdout.jsonl",
+      "sha256": "371e24230a4a86e759ed6dd6b79fc078c47d9ffd976d721b73bd3aa8a0d35024"
+    },
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/metadata.jsonl",
+      "sha256": "e01b67d37e1f56090dcadcb91277a341f206f3c6a4e2fbced579e18313bf3933"
+    },
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/reader_compat.json",
+      "sha256": "a54b384ded28ca3fd03e2d512c894fecd20069dd92f451243db9a02d5a0aa44f"
+    },
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/rules_used.jsonl",
+      "sha256": "0d165dab84a7130d83306ab65f9a2a57213423831938f4d822a5e805c03f9812"
+    },
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/train.jsonl",
+      "sha256": "186c6d66f02236c2fa3bb96376786ae03ff700720e36573a2b78fed52c6e359a"
+    },
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/validation.jsonl",
+      "sha256": "6c4173b78b5942f626b43cb90158260edacfc861575ed6df1b61ebe16200e714"
+    },
+    {
+      "path": "round3/C2/run_20261217_1247/11_release/verification_report.json",
+      "sha256": "62c14d7b376bbf3abe29d1b6bd75cc7b6a42e0819b40d6ee16bf4f07d2c9a767"
+    },
+    {
+      "path": "round3/C2_1/run_20261217_1550/16_review_ledger.jsonl",
+      "sha256": "71af5aeea4bb4f9a57cf52e7415ec049dfe32e51d908567c3b41bc3073fbffc6"
+    }
+  ]
+}

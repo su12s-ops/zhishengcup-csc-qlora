@@ -1,0 +1,9 @@
+{
+  "script": "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\formal\\trainer.py",
+  "sha256": "42035834d03cf6b34c4f56c252bf597a464b5f1e044ee6bd1f9816633578bf5a",
+  "args": [
+    "train",
+    "--archive",
+    "E:\\竞赛\\智胜杯\\智胜杯_GitHub交接版\\zhishengcup-csc-qlora\\local_gpu\\experiments\\12月19日_09时28分_第11次训练"
+  ]
+}

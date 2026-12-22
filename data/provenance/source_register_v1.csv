@@ -1,0 +1,5 @@
+id,name,url,terms,acquired,version,method,processing
+ORIG1,本项目八领域原创及待核语句,local:data/raw,本次由AI为本项目编写未引入外部文章或数据集，未作独占性或法律鉴定,2026-12-16,v1.0,逐句撰写,清洗分组及受约束注错
+LEX1,自编锚点词对,local:data/raw/lexicon.txt,自编词对含规则说明书通用现象，未采集dev答案表,2026-12-16,v1.0,词对设计,拼音校验及限定上下文
+DEV,组委会公开集,local:dev.jsonl,仅限赛内分析评测不训练,2026-12-16,58bb48c7,本机读取,特征统计与隔离检查
+QWEN,官方分词器和配置,https://modelscope.cn/models/Qwen/Qwen3-1.7B-Base,Apache-2.0及赛事约束,2026-12-16,official/model.json,resolve/master逐文件下载,核验后本地分词

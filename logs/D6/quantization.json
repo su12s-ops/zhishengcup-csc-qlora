@@ -1,0 +1,10 @@
+{
+  "load_seconds": 2.798,
+  "nf4_double_layers": 196,
+  "compute_dtype": "float16",
+  "device": "cuda:0",
+  "tokenizer_length": 151669,
+  "vocab_size": 151936,
+  "allocated_mib_after_load": 1288.46,
+  "reserved_mib_after_load": 1722.0
+}

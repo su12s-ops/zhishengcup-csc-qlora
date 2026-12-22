@@ -1,0 +1,187 @@
+{"correct": "必须", "wrong": "必需", "accept": "必须(?:坚持|加强|采取|遵守|依法|严格|认真|及时|如实|按照|向|在|把|将|以|做|履行|提供|说明|保证|确保|保持|使用|执行|落实|完善|建立|健全|推动|促进|维护|尊重|保护|接受|参加|具备|符合|考虑|防止|禁止|控制|提高|增强|加大|降低|减少|实现|完成|解决|处理|开展|进行|组织|制定|研究|学习|掌握|明确|承认|利用|发挥|有)", "note": "副词“必须”后接动词；同音形容词“必需”多接名词（必需品）。"}
+{"correct": "必需", "wrong": "必须", "accept": "必需(?:的|品|条件|物资|设备|资金|原料|营养|氨基酸|脂肪酸|微量元素|维生素)", "note": "形容词“必需”修饰名词；“必须”为副词。"}
+{"correct": "权力", "wrong": "权利", "accept": "(?:国家|政府|行政|立法|司法|最高|人民|集中|统一|管理|审批|监管|执法|监督)权力", "note": "“权力”指政治/管理上的强制力；“权利”指公民享有的利益。"}
+{"correct": "权利", "wrong": "权力", "accept": "(?:公民|合法|正当|基本|享有|保障|保护|侵犯|维护|行使|政治|民主|财产|劳动|受教育|知情|人身)权利", "note": "“权利”与“权力”近义易混；此处为公民权利。"}
+{"correct": "启事", "wrong": "启示", "accept": "(?:寻物|招领|招聘|征稿|征文|遗失)启事", "note": "“启事”是公开声明文体；“启示”是启发。"}
+{"correct": "截至", "wrong": "截止", "accept": "截至(?:目前|现在|今年|去年|本月|上月|年底|今日|日前)", "note": "“截至”后接时间点；“截止”是不再进展。"}
+{"correct": "反应", "wrong": "反映", "accept": "(?:化学|过敏|生理|免疫|应激|链式|聚变|核|炎症|不良|药物|心理)反应", "note": "“反应”是机体/物质的变化；“反映”是把情况表现出来。"}
+{"correct": "反映", "wrong": "反应", "accept": "反映(?:意见|情况|问题|诉求|真实|现实|民意|意愿|心声|出来|了|着)", "note": "“反映意见/情况”是正确搭配。"}
+{"correct": "度过", "wrong": "渡过", "accept": "度过(?:假期|寒假|暑假|春节|一生|晚年|童年|时光|日子|岁月|周末|夜晚|一天)", "note": "“度过”用于时间；“渡过”用于过河/难关。"}
+{"correct": "渡过", "wrong": "度过", "accept": "渡过(?:难关|危机|困境|困难|长江|黄河|大河|河流|大海|河湖|险滩)", "note": "“渡过难关/河流”为正确搭配。"}
+{"correct": "部署", "wrong": "布署", "accept": "部署", "note": "规范词形为“部署”，不是“布署”。"}
+{"correct": "松弛", "wrong": "松驰", "accept": "松弛", "note": "规范词形为“松弛”，不是“松驰”。"}
+{"correct": "竣工", "wrong": "峻工", "accept": "竣工", "note": "规范词形为“竣工”，不是“峻工”。"}
+{"correct": "寒暄", "wrong": "寒喧", "accept": "寒暄", "note": "规范词形为“寒暄”，不是“寒喧”。"}
+{"correct": "迫不及待", "wrong": "迫不急待", "accept": "迫不及待", "note": "成语“迫不及待”，不是“迫不急待”。"}
+{"correct": "一如既往", "wrong": "一如继往", "accept": "一如既往", "note": "成语“一如既往”，不是“一如继往”。"}
+{"correct": "走投无路", "wrong": "走头无路", "accept": "走投无路", "note": "成语“走投无路”，不是“走头无路”。"}
+{"correct": "铤而走险", "wrong": "挺而走险", "accept": "铤而走险", "note": "成语“铤而走险”。"}
+{"correct": "墨守成规", "wrong": "墨守陈规", "accept": "墨守成规", "note": "成语“墨守成规”。"}
+{"correct": "弘扬", "wrong": "宏扬", "accept": "弘扬", "note": "规范词形为“弘扬”。"}
+{"correct": "融洽", "wrong": "融恰", "accept": "融洽", "note": "规范词形为“融洽”。"}
+{"correct": "抉择", "wrong": "决择", "accept": "抉择", "note": "规范词形为“抉择”。"}
+{"correct": "坐落", "wrong": "座落", "accept": "坐落", "note": "规范词形为“坐落”。"}
+{"correct": "妨碍", "wrong": "防碍", "accept": "妨碍", "note": "规范词形为“妨碍”。"}
+{"correct": "濒临", "wrong": "频临", "accept": "濒临", "note": "规范词形为“濒临”。"}
+{"correct": "精粹", "wrong": "精萃", "accept": "精粹", "note": "规范词形为“精粹”。"}
+{"correct": "按部就班", "wrong": "按步就班", "accept": "按部就班", "note": "成语“按部就班”。"}
+{"correct": "不假思索", "wrong": "不加思索", "accept": "不假思索", "note": "成语“不假思索”。"}
+{"correct": "变本加厉", "wrong": "变本加利", "accept": "变本加厉", "note": "成语“变本加厉”。"}
+{"correct": "别出心裁", "wrong": "别出新裁", "accept": "别出心裁", "note": "成语“别出心裁”。"}
+{"correct": "不计其数", "wrong": "不记其数", "accept": "不计其数", "note": "成语“不计其数”。"}
+{"correct": "甘拜下风", "wrong": "甘败下风", "accept": "甘拜下风", "note": "成语“甘拜下风”。"}
+{"correct": "矫揉造作", "wrong": "娇揉造作", "accept": "矫揉造作", "note": "成语“矫揉造作”。"}
+{"correct": "再接再厉", "wrong": "再接再励", "accept": "再接再厉", "note": "成语“再接再厉”。"}
+{"correct": "世外桃源", "wrong": "世外桃园", "accept": "世外桃源", "note": "成语“世外桃源”。"}
+{"correct": "川流不息", "wrong": "穿流不息", "accept": "川流不息", "note": "成语“川流不息”。"}
+{"correct": "一鼓作气", "wrong": "一股作气", "accept": "一鼓作气", "note": "成语“一鼓作气”。"}
+{"correct": "谈笑风生", "wrong": "谈笑风声", "accept": "谈笑风生", "note": "成语“谈笑风生”。"}
+{"correct": "声名鹊起", "wrong": "声名雀起", "accept": "声名鹊起", "note": "成语“声名鹊起”。"}
+{"correct": "相形见绌", "wrong": "相形见拙", "accept": "相形见绌", "note": "成语“相形见绌”。"}
+{"correct": "直截了当", "wrong": "直接了当", "accept": "直截了当", "note": "成语“直截了当”。"}
+{"correct": "恰如其分", "wrong": "恰如其份", "accept": "恰如其分", "note": "成语“恰如其分”。"}
+{"correct": "行使职权", "wrong": "行驶职权", "accept": "行使职权", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "依法行使", "wrong": "依法行驶", "accept": "依法行使", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "提供帮助", "wrong": "提出帮助", "accept": "提供帮助", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "发挥作用", "wrong": "发扬作用", "accept": "发挥作用", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "发挥优势", "wrong": "发扬优势", "accept": "发挥优势", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "作出反应", "wrong": "作出反映", "accept": "作出反应", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "反映情况", "wrong": "反应情况", "accept": "反映情况", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "反映问题", "wrong": "反应问题", "accept": "反映问题", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "承担责任", "wrong": "承受责任", "accept": "承担责任", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格遵守", "wrong": "严厉遵守", "accept": "严格遵守", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格按照", "wrong": "严厉按照", "accept": "严格按照", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "截至目前", "wrong": "截止目前", "accept": "截至目前", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "登录系统", "wrong": "登陆系统", "accept": "登录系统", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "招聘启事", "wrong": "招聘启示", "accept": "招聘启事", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "寻物启事", "wrong": "寻物启示", "accept": "寻物启事", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "截止日期", "wrong": "截至日期", "accept": "截止日期", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "获得启示", "wrong": "获得启事", "accept": "获得启示", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "制定计划", "wrong": "制造计划", "accept": "制定计划", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行监督", "wrong": "举行监督", "accept": "进行监督", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行检查", "wrong": "举行检查", "accept": "进行检查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "提供便利", "wrong": "提出便利", "accept": "提供便利", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "采取措施", "wrong": "采纳措施", "accept": "采取措施", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "采取整改措施", "wrong": "采纳整改措施", "accept": "采取整改措施", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "承担相应责任", "wrong": "承受相应责任", "accept": "承担相应责任", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "有关部门", "wrong": "有关部位", "accept": "有关部门", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "相关部门", "wrong": "相关部位", "accept": "相关部门", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格执行", "wrong": "严厉执行", "accept": "严格执行", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "接受监督", "wrong": "接收监督", "accept": "接受监督", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "相应措施", "wrong": "响应措施", "accept": "相应措施", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "采取相应", "wrong": "采纳相应", "accept": "采取相应", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "依法履行", "wrong": "依法旅行", "accept": "依法履行", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "履行职责", "wrong": "旅行职责", "accept": "履行职责", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "行使权利", "wrong": "行驶权利", "accept": "行使权利", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "行使权力", "wrong": "行驶权力", "accept": "行使权力", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "承担法律责任", "wrong": "承受法律责任", "accept": "承担法律责任", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "承担赔偿责任", "wrong": "承受赔偿责任", "accept": "承担赔偿责任", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "符合条件", "wrong": "符和条件", "accept": "符合条件", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "符合规定", "wrong": "符和规定", "accept": "符合规定", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "采取有效措施", "wrong": "采纳有效措施", "accept": "采取有效措施", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格落实", "wrong": "严厉落实", "accept": "严格落实", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格控制", "wrong": "严厉控制", "accept": "严格控制", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行核查", "wrong": "举行核查", "accept": "进行核查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "遵守法律", "wrong": "尊守法律", "accept": "遵守法律", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "权利义务", "wrong": "权力义务", "accept": "权利义务", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "化学反应", "wrong": "化学反映", "accept": "化学反应", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "反映意见", "wrong": "反应意见", "accept": "反映意见", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "反映诉求", "wrong": "反应诉求", "accept": "反映诉求", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "行驶证", "wrong": "行使证", "accept": "行驶证", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "必须遵守", "wrong": "必需遵守", "accept": "必须遵守", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "所必需", "wrong": "所必须", "accept": "所必需", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "截止时间", "wrong": "截至时间", "accept": "截止时间", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "截至当天", "wrong": "截止当天", "accept": "截至当天", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "招领启事", "wrong": "招领启示", "accept": "招领启事", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "登录账号", "wrong": "登陆账号", "accept": "登录账号", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "改善条件", "wrong": "改正条件", "accept": "改善条件", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "截至年底", "wrong": "截止年底", "accept": "截至年底", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "发挥功能", "wrong": "发扬功能", "accept": "发挥功能", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展工作", "wrong": "开办工作", "accept": "开展工作", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "制定标准", "wrong": "制造标准", "accept": "制定标准", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "采取行动", "wrong": "采纳行动", "accept": "采取行动", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "采取必要", "wrong": "采纳必要", "accept": "采取必要", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "受益", "wrong": "收益", "accept": "受益", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "收益", "wrong": "受益", "accept": "收益", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "启示", "wrong": "启事", "accept": "启示", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "截止", "wrong": "截至", "accept": "截止", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "报到", "wrong": "报道", "accept": "报到", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "报道", "wrong": "报到", "accept": "报道", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "签订", "wrong": "签定", "accept": "签订", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "沟通", "wrong": "勾通", "accept": "沟通", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "树立", "wrong": "竖立", "accept": "树立", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "贯彻", "wrong": "惯彻", "accept": "贯彻", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "启用", "wrong": "起用", "accept": "启用", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "侦查", "wrong": "侦察", "accept": "侦查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "作为", "wrong": "做为", "accept": "作为", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进一步", "wrong": "近一步", "accept": "进一步", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "不胫而走", "wrong": "不径而走", "accept": "不胫而走", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "墨守成规", "wrong": "默守成规", "accept": "墨守成规", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "滥竽充数", "wrong": "烂芋充数", "accept": "滥竽充数", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "优柔寡断", "wrong": "忧柔寡断", "accept": "优柔寡断", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "张灯结彩", "wrong": "张灯结采", "accept": "张灯结彩", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "一筹莫展", "wrong": "一愁莫展", "accept": "一筹莫展", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "委曲求全", "wrong": "委屈求全", "accept": "委曲求全", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "美轮美奂", "wrong": "美仑美奂", "accept": "美轮美奂", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "金榜题名", "wrong": "金榜提名", "accept": "金榜题名", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "出其不意", "wrong": "出奇不意", "accept": "出其不意", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "人情世故", "wrong": "人情事故", "accept": "人情世故", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "名副其实", "wrong": "名符其实", "accept": "名副其实", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "首屈一指", "wrong": "首曲一指", "accept": "首屈一指", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "欢度", "wrong": "欢渡", "accept": "欢度", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "好像", "wrong": "好象", "accept": "好像", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "急躁", "wrong": "急燥", "accept": "急躁", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "辐射", "wrong": "幅射", "accept": "辐射", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "缘分", "wrong": "缘份", "accept": "缘分", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "陷阱", "wrong": "陷井", "accept": "陷阱", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "元宵", "wrong": "元霄", "accept": "元宵", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "装帧", "wrong": "装祯", "accept": "装帧", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "篮球", "wrong": "蓝球", "accept": "篮球", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "帐篷", "wrong": "帐蓬", "accept": "帐篷", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "竟然", "wrong": "竞然", "accept": "竟然", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "家具", "wrong": "家俱", "accept": "家具", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "长效机制", "wrong": "常效机制", "accept": "长效机制", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行检测", "wrong": "举行检测", "accept": "进行检测", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行检验", "wrong": "举行检验", "accept": "进行检验", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行评价", "wrong": "举行评价", "accept": "进行评价", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行评审", "wrong": "举行评审", "accept": "进行评审", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行审计", "wrong": "举行审计", "accept": "进行审计", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行验收", "wrong": "举行验收", "accept": "进行验收", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行排查", "wrong": "举行排查", "accept": "进行排查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行清理", "wrong": "举行清理", "accept": "进行清理", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行复查", "wrong": "举行复查", "accept": "进行复查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行复核", "wrong": "举行复核", "accept": "进行复核", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行论证", "wrong": "举行论证", "accept": "进行论证", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行公示", "wrong": "举行公示", "accept": "进行公示", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行备案", "wrong": "举行备案", "accept": "进行备案", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行登记", "wrong": "举行登记", "accept": "进行登记", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行审核", "wrong": "举行审核", "accept": "进行审核", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行监测", "wrong": "举行监测", "accept": "进行监测", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行抽查", "wrong": "举行抽查", "accept": "进行抽查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行鉴定", "wrong": "举行鉴定", "accept": "进行鉴定", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "进行核算", "wrong": "举行核算", "accept": "进行核算", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格履行", "wrong": "严厉履行", "accept": "严格履行", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格管理", "wrong": "严厉管理", "accept": "严格管理", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格执法", "wrong": "严厉执法", "accept": "严格执法", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "严格把关", "wrong": "严厉把关", "accept": "严格把关", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "制定政策", "wrong": "制造政策", "accept": "制定政策", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "制定方案", "wrong": "制造方案", "accept": "制定方案", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "制定规划", "wrong": "制造规划", "accept": "制定规划", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "履行承诺", "wrong": "旅行承诺", "accept": "履行承诺", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "履行程序", "wrong": "旅行程序", "accept": "履行程序", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展检查", "wrong": "开办检查", "accept": "开展检查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展调查", "wrong": "开办调查", "accept": "开展调查", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展研究", "wrong": "开办研究", "accept": "开展研究", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展试点", "wrong": "开办试点", "accept": "开展试点", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展服务", "wrong": "开办服务", "accept": "开展服务", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展合作", "wrong": "开办合作", "accept": "开展合作", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展宣传", "wrong": "开办宣传", "accept": "开展宣传", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展培训", "wrong": "开办培训", "accept": "开展培训", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "开展评估", "wrong": "开办评估", "accept": "开展评估", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "提高效率", "wrong": "提拔效率", "accept": "提高效率", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "提高水平", "wrong": "提拔水平", "accept": "提高水平", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "提高能力", "wrong": "提拔能力", "accept": "提高能力", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "承担义务", "wrong": "承受义务", "accept": "承担义务", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "承担任务", "wrong": "承受任务", "accept": "承担任务", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "防止事故", "wrong": "防治事故", "accept": "防止事故", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}
+{"correct": "增强意识", "wrong": "增加意识", "accept": "增强意识", "note": "C1 已审 word 规则（词例）。", "source": "c1_word_rule"}

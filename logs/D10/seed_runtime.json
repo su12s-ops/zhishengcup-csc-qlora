@@ -1,0 +1,11 @@
+{
+  "seed": 20261216,
+  "initial_parameters_sha256": "acaa9e1c49b0dee59804b572e1ef5eb2cfd7b4d43430032963b22dbf384f464d",
+  "torch_cpu_rng_sha256": "c41702611898118c5d6ed9399a47ec698824ae13ac8a55c8fe222a968806242f",
+  "cuda_rng_sha256": [
+    "b1012f8222a166e4906a6a0f6655109c84cdf57bc92b14b7a735f257f9ce394c"
+  ],
+  "deterministic_algorithms": false,
+  "cudnn_deterministic": false,
+  "cudnn_benchmark": false
+}

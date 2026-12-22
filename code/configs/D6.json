@@ -1,0 +1,5 @@
+{
+  "train": "data/train/d6_train.jsonl",
+  "epochs": 3,
+  "sha256": "ede887eb0ef1a816eb4fc3effee1f9db1d27bcfcc9d4f8bc2a3606bc01b9d19e"
+}

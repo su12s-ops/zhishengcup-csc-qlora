@@ -1,0 +1,101 @@
+{
+  "n_pairs": 6,
+  "drop_ids": [
+    "C2-0182",
+    "C2-0195",
+    "C2-0253",
+    "C2-0262",
+    "C2-0322",
+    "C2-0619"
+  ],
+  "details": {
+    "C2-0195": {
+      "keep": "C2-0205",
+      "pair": {
+        "a_id": "C2-0195",
+        "b_id": "C2-0205",
+        "orig_max": 88.4,
+        "mask_max": 88.4,
+        "jac3_max": 0.5,
+        "triggers": [
+          "jac3",
+          "mask",
+          "orig"
+        ]
+      }
+    },
+    "C2-0253": {
+      "keep": "C2-0235",
+      "pair": {
+        "a_id": "C2-0235",
+        "b_id": "C2-0253",
+        "orig_max": 84.8,
+        "mask_max": 84.8,
+        "jac3_max": 0.467,
+        "triggers": [
+          "mask",
+          "orig"
+        ]
+      }
+    },
+    "C2-0262": {
+      "keep": "C2-0260",
+      "pair": {
+        "a_id": "C2-0260",
+        "b_id": "C2-0262",
+        "orig_max": 83.9,
+        "mask_max": 83.9,
+        "jac3_max": 0.479,
+        "triggers": [
+          "mask",
+          "orig"
+        ]
+      }
+    },
+    "C2-0322": {
+      "keep": "C2-0309",
+      "pair": {
+        "a_id": "C2-0309",
+        "b_id": "C2-0322",
+        "orig_max": 97.8,
+        "mask_max": 97.8,
+        "jac3_max": 0.872,
+        "triggers": [
+          "jac3",
+          "mask",
+          "orig"
+        ]
+      }
+    },
+    "C2-0619": {
+      "keep": "C2-0609",
+      "pair": {
+        "a_id": "C2-0609",
+        "b_id": "C2-0619",
+        "orig_max": 95.0,
+        "mask_max": 95.0,
+        "jac3_max": 0.81,
+        "triggers": [
+          "jac3",
+          "mask",
+          "orig"
+        ]
+      }
+    },
+    "C2-0182": {
+      "keep": "C2-0181",
+      "pair": {
+        "a_id": "C2-0181",
+        "b_id": "C2-0182",
+        "orig_max": 78.3,
+        "mask_max": 78.3,
+        "jac3_max": 0.5,
+        "triggers": [
+          "jac3",
+          "orig"
+        ]
+      }
+    }
+  },
+  "rule": "保留 event_count>0；并列保留 id 小者；另一条 淘汰（近重复）"
+}
